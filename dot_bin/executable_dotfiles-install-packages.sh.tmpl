@@ -62,6 +62,7 @@ cask "ghostty"{{ if eq .computerName "S0184534" -}}, { appdir: "~/Applications" 
 cask "istat-menus"
 cask "iterm2"
 cask "meld"{{ if eq .computerName "S0184534" -}}, { appdir: "~/Applications" }{{- end }}
+cask "obsidian"{{ if eq .computerName "S0184534" -}}, args: { appdir: "~/Applications" }{{- end }}
 cask "raycast"
 cask "rectangle"
 cask "the-unarchiver"
@@ -183,7 +184,6 @@ cask "httpie-desktop", args: { appdir: "~/Applications" }
 cask "marked-app"
 cask "miro", args: { appdir: "~/Applications" }
 cask "notunes", args: { appdir: "~/Applications" }
-cask "obsidian", args: { appdir: "~/Applications" }
 cask "rapidapi"
 cask "temurin" # Latest Java version. Required by visualvm
 cask "visualvm", args: { appdir: "~/Applications" }
