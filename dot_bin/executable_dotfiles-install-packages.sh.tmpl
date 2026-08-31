@@ -61,6 +61,7 @@ cask "font-alegreya" # Needed for Doom Emacs
 cask "ghostty"{{ if eq .computerName "S0184534" -}}, { appdir: "~/Applications" }{{- end }}
 cask "istat-menus"
 cask "iterm2"
+cask "launchbar"{{ if eq .computerName "S0184534" -}}, args: { appdir: "~/Applications" }{{- end }}
 cask "meld"{{ if eq .computerName "S0184534" -}}, { appdir: "~/Applications" }{{- end }}
 cask "obsidian"{{ if eq .computerName "S0184534" -}}, args: { appdir: "~/Applications" }{{- end }}
 cask "raycast"
@@ -106,7 +107,6 @@ cask "firefox"
 cask "hazel"
 cask "jordanbaird-ice"
 cask "keybase"
-cask "launchbar"
 cask "mailmate@beta"
 cask "meta"
 cask "moneymoney"
