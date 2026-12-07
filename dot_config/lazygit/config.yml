@@ -6,3 +6,4 @@ git:
       command: delta --dark --paging=never
   allBranchesLogCmds:
     - git log --graph --all --color=always --pretty='format:%Cred%h %Cblue%an (%ad)%Cgreen%d %Creset%s' --date=relative
+    - git log --graph --all --color=always --pretty='format:%Cred%h %Cblue%an (%ad)%Cgreen%d %Creset%s' --date=relative --decorate-refs-exclude=refs/tags
